@@ -12,20 +12,19 @@ const Items = () => {
 
   return (
     <div className="bg-white rounded-3xl">
-      <table className="border-collapse p-5 w-full">
+      <table className="border-collapse p-5 w-full mt-8 mb-32">
         <thead>
           <tr>
-            <th className="p-3">Items</th>
-            <th className="p-3">Current Bid</th>
-            <th className="p-3">Time Left</th>
-            <th className="p-3">Bid Now</th>
+            <th className="text-left pl-5">Items</th>
+            <th className="text-center p-3">Current Bid</th>
+            <th className="text-center p-3">Time Left</th>
+            <th className="text-center p-3">Bid Now</th>
           </tr>
         </thead>
         <tbody>
           {items.map((item) => (
-            <Item item={item}></Item>
+            <Item key={item.id} item={item}></Item>
           ))}
-          ;
         </tbody>
       </table>
     </div>

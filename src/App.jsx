@@ -10,8 +10,8 @@ function App() {
       <Navbar></Navbar>
       <Banner></Banner>
       <div className="bg-[#EBF0F5]">
-        <div className="main-container  flex w-[90%] mx-auto">
-          <div className="left-container w-[70%] border-2">
+        <div className="main-container flex w-[90%] mx-auto gap-4">
+          <div className="left-container w-[70%]">
             <div>
               {" "}
               <h3 className="text-3xl text-[#0e2954] font-medium mt-24">
