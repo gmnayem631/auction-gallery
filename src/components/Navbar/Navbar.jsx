@@ -7,7 +7,7 @@ const Navbar = () => {
     <div className="bg-base-100 shadow-sm">
       <div className="navbar flex w-[90%] mx-auto justify-between">
         <div>
-          <a className="btn btn-ghost text-xl text-blue-400">
+          <a className="font-bold text-xl text-blue-400">
             Auction<span className="text-yellow-400">Gallery</span>
           </a>
         </div>
