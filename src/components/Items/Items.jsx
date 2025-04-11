@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Item from "../Item/Item";
 
-const Items = () => {
+const Items = ({ handleFavorite }) => {
   const [items, setItems] = useState([]);
 
   useEffect(() => {
@@ -23,7 +23,11 @@ const Items = () => {
         </thead>
         <tbody>
           {items.map((item) => (
-            <Item key={item.id} item={item}></Item>
+            <Item
+              key={item.id}
+              item={item}
+              handleFavorite={handleFavorite}
+            ></Item>
           ))}
         </tbody>
       </table>
